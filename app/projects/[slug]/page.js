@@ -39,5 +39,5 @@ export default async function ProjectDetailPage({ params }) {
         {!project.github && (project.demo || project.resources?.length > 0) && <p>A public GitHub repository is not listed for this project.</p>}
       </div></section>
     </article>
-  </main><footer><div><strong>Turpu Saandeep Sai</strong><span>Backend & AI systems developer</span></div><nav aria-label="Footer navigation"><a href="/">Home</a><a href="/projects">All projects</a><a href="/#contact">Contact</a></nav><span>© {new Date().getFullYear()}</span></footer></div></>;
+  </main><footer><div><strong>Turpu Saandeep Sai</strong><span>AI Engineer & Backend Developer</span></div><nav aria-label="Footer navigation"><a href="/">Home</a><a href="/projects">All projects</a><a href="/#contact">Contact</a></nav><span>© {new Date().getFullYear()}</span></footer></div></>;
 }

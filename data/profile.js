@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Turpu Saandeep Sai',
-  role: 'Backend & AI Systems Developer',
+  role: 'AI Engineer & Backend Developer',
   email: 'saandeepsaiturpu@gmail.com',
   phone: '+91 6304274003',
   github: 'https://github.com/Saandeep-Sai',
